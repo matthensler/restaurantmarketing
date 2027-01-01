@@ -1,0 +1,1 @@
+window.CALC={o:{a:['pct',function({spend,guests,check,margin}){return (guests*check*margin/100-spend)/spend*100}],b:['usd',function({spend,guests,check,margin}){return spend/guests}],c:['usd',function({spend,guests,check,margin}){return guests*check}]},share:"{a} return, {b} per new guest"};
